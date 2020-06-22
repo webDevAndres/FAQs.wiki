@@ -25,7 +25,7 @@ This page will explain how the code works for this project.
 [`this`](https://www.w3schools.com/js/js_this.asp)
 [`hasAttribute method of the HTML DOM`](https://www.w3schools.com/jsref/met_element_hasattribute.asp)
 [`removeAttribute method of the HTML DOM`](https://www.w3schools.com/jsref/met_element_removeattribute.asp)
-[`getElementsbyTagName`](https://www.w3schools.com/js/js_conventions.asp)
+[`getElementsbyTagName`](https://www.w3schools.com/jsref/met_document_getelementsbytagname.asp)
 ***
 
 The JavaScript will be used to toggle the display of the divs and the plus/minus signs. At the top of the page strict mode is enabled and so is the $ function that returns the id of an element. In order to get the toggle to work, an onload event handler will be used to get the elements in variables. The first statement gets all the elements with the id of faqs and stores them in a variable. In this case there is just one element with the faq id. The next step will be to get the h2 elements within the faqs variable by using `getElementsbyTagName method`. After this, the function expression that will handle the event will be attached to each h2 element. This is accomplished by the for loop which will attach the toggle event handler to each h2 element in the h2Elements array. Finally, the focus will be set to the first <a> element in the first h2 element.
