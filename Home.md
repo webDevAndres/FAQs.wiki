@@ -5,7 +5,7 @@ This page will explain how the code works for this project.
 **code:**
 [`<meta charset="UTF-8">`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meta)
 [`<meta name="viewport" content="width=device-width, initial-scale=1.0">`](https://www.w3schools.com/html/html_responsive.asp)
-[`<title>MPG Application</title>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/title)
+[`<title></title>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/title)
 [`<link rel="stylesheet" href="style.css">`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/link)
 [`<script></script>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script)
 [`disabled`](https://www.w3schools.com/tags/att_input_disabled.asp)
